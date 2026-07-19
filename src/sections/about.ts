@@ -2,16 +2,16 @@ import { createEl } from '../utils/dom';
 
 export function mountAbout(container: HTMLElement) {
   const html = `
-    <section id="about" class="py-24 bg-snow relative">
+    <section id="about" class="py-16 sm:py-24 bg-snow relative">
       <!-- Decorative background element -->
       <div class="absolute top-0 right-0 w-64 h-64 bg-accent/5 rounded-full blur-3xl -mr-32 -mt-32"></div>
       
-      <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 relative z-10">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 sm:gap-16 items-center">
           
           <div class="about-content space-y-6">
             <h2 class="text-accent font-bold tracking-widest uppercase text-sm">About Black Llama</h2>
-            <h3 class="text-4xl md:text-5xl font-display font-bold leading-tight">
+            <h3 class="text-3xl sm:text-4xl md:text-5xl font-display font-bold leading-tight">
               Rooted in Thamel.<br/>
               <span class="text-slate">Elevating Nepal.</span>
             </h3>

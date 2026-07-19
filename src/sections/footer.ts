@@ -1,12 +1,13 @@
 import { createEl } from '../utils/dom';
+import { DISPLAY_PHONE, EMAIL, buildTelLink, buildQuickSmsLink } from '../lib/contactLinks';
 
 export function mountFooter(container: HTMLElement) {
   const html = `
-    <footer class="bg-ink text-snow pt-20 pb-10 border-t-4 border-accent">
-      <div class="max-w-7xl mx-auto px-6 lg:px-12">
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
+    <footer class="bg-ink text-snow pt-16 sm:pt-20 pb-24 md:pb-10 border-t-4 border-accent">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 sm:gap-12 mb-12 sm:mb-16">
           
-          <div class="col-span-1 md:col-span-1">
+          <div class="sm:col-span-2 md:col-span-1">
             <div class="flex items-center gap-3 mb-6">
               <img src="/assets/images/logo/black_llamas.jpeg" alt="Black Llama Tours Logo" class="h-10 w-10 rounded-full object-cover" />
               <span class="font-display font-bold text-xl tracking-wide uppercase text-white">Black Llama</span>
@@ -23,13 +24,33 @@ export function mountFooter(container: HTMLElement) {
               <li><a href="#about" class="text-slate hover:text-white transition-colors text-sm nav-link">About Us</a></li>
               <li><a href="#tours" class="text-slate hover:text-white transition-colors text-sm nav-link">Tours & Packages</a></li>
               <li><a href="#gallery" class="text-slate hover:text-white transition-colors text-sm nav-link">Gallery</a></li>
+              <li><a href="#contact" class="text-slate hover:text-white transition-colors text-sm nav-link">Contact</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="font-display font-bold text-lg mb-6">Reach Us</h4>
+            <ul class="space-y-3 text-sm">
+              <li>
+                <a href="${buildQuickSmsLink()}" class="text-accent hover:text-white font-semibold transition-colors flex items-center gap-2">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4 shrink-0">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z" />
+                  </svg>
+                  Text Us — Quick Inquiry
+                </a>
+              </li>
+              <li>
+                <a href="${buildTelLink()}" class="text-slate hover:text-white transition-colors">${DISPLAY_PHONE}</a>
+              </li>
+              <li>
+                <a href="mailto:${EMAIL}" class="text-slate hover:text-white transition-colors break-all">${EMAIL}</a>
+              </li>
             </ul>
           </div>
           
           <div>
             <h4 class="font-display font-bold text-lg mb-6">Connect</h4>
             <div class="flex gap-4">
-              <!-- Social Placeholders -->
               <a href="#" class="w-10 h-10 rounded-full bg-snow/10 flex items-center justify-center text-white hover:bg-accent transition-colors" aria-label="Facebook">
                 <svg fill="currentColor" viewBox="0 0 24 24" class="w-5 h-5"><path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd"></path></svg>
               </a>
@@ -42,7 +63,7 @@ export function mountFooter(container: HTMLElement) {
         </div>
         
         <div class="border-t border-snow/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p class="text-slate text-sm">
+          <p class="text-slate text-sm text-center md:text-left">
             &copy; ${new Date().getFullYear()} Black Llama Tours and Travels. All rights reserved.
           </p>
           <p class="text-slate text-xs">

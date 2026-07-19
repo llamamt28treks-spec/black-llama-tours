@@ -8,6 +8,7 @@ import { mountWhyBookWithUs } from './sections/whyBookWithUs';
 import { mountContact } from './sections/contact';
 import { mountFooter } from './sections/footer';
 import { mountFloatingContactButtons } from './components/floatingContactButtons';
+import { mountMobileContactBar } from './components/mobileContactBar';
 import { initSmoothScroll } from './lib/smoothScroll';
 import { initAnimations } from './lib/animations';
 
@@ -24,6 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
   mountContact(app);
   mountFooter(app);
   mountFloatingContactButtons(app);
+  mountMobileContactBar(app);
   
   // 2. Initialize UX features
   // Wait a tick for DOM to fully settle before calculating heights for ScrollTrigger

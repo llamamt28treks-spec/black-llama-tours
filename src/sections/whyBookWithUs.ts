@@ -2,12 +2,12 @@ import { createEl } from '../utils/dom';
 
 export function mountWhyBookWithUs(container: HTMLElement) {
   const html = `
-    <section class="py-24 bg-surface border-y border-line/50">
-      <div class="max-w-7xl mx-auto px-6 lg:px-12">
+    <section class="py-16 sm:py-24 bg-surface border-y border-line/50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
         
         <div class="text-center mb-16 why-header">
           <h2 class="text-accent font-bold tracking-widest uppercase text-sm mb-4">Trust & Expertise</h2>
-          <h3 class="text-4xl font-display font-bold text-ink">Why Travel with Black Llama?</h3>
+          <h3 class="text-3xl sm:text-4xl font-display font-bold text-ink">Why Travel with Black Llama?</h3>
         </div>
         
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">

@@ -6,11 +6,11 @@ import gsap from 'gsap';
 
 export function mountTours(container: HTMLElement) {
   const html = `
-    <section id="tours" class="py-24 bg-snow">
-      <div class="max-w-7xl mx-auto px-6 lg:px-12">
+    <section id="tours" class="py-16 sm:py-24 bg-snow">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
         <div class="text-center mb-16 tours-header">
           <h2 class="text-accent font-bold tracking-widest uppercase text-sm mb-4">Discover Nepal</h2>
-          <h3 class="text-4xl md:text-5xl font-display font-bold text-ink">Curated Experiences</h3>
+          <h3 class="text-3xl sm:text-4xl md:text-5xl font-display font-bold text-ink">Curated Experiences</h3>
         </div>
         
         <div id="filter-container"></div>
