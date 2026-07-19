@@ -15,7 +15,7 @@ export function mountHero(container: HTMLElement) {
         <div class="absolute inset-0 bg-gradient-to-b from-ink/70 via-ink/40 to-snow z-10"></div>
       </div>
 
-      <div class="relative z-20 w-full max-w-5xl mx-auto px-4 sm:px-6 text-center pt-8 pb-28 md:pb-20">
+      <div class="relative z-20 w-full max-w-5xl mx-auto px-4 sm:px-6 text-center pt-8 pb-20 md:pb-20">
         <h1 class="hero-text text-[2rem] leading-[1.1] sm:text-5xl md:text-7xl lg:text-8xl font-display font-black text-white uppercase mb-4 sm:mb-6 tracking-tight drop-shadow-md">
           8 of the World's 10 Highest Peaks.
           <span class="block text-accent mt-1 sm:mt-2">One Underrated Country.</span>
