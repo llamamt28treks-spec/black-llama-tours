@@ -1,6 +1,6 @@
 export const PHONE_NUMBER = '+9779861242810';
 export const DISPLAY_PHONE = '+977 9861242810';
-export const EMAIL = 'info@blackllamatours.com';
+export const EMAIL = 'llamamt.28treks@gmail.com';
 
 const DEFAULT_SMS_BODY =
   "Hi Black Llama Tours! I'd like to inquire about a Himalayan adventure. Could you help me plan my trip?";
